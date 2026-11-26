@@ -143,7 +143,7 @@ Then open http://localhost:3000
 
 Supervised by **Dr. Mostafa Hamadi**, University of Doha for Science and Technology.
 
-Aisha Uddin · Asma Ruma · Hanan Ahmed Moosa · Maryam Mahaboob · Rabiya Ishaq · Rawana Poovathingal
+Aisha Uddin · Asma Ruma · Hanan Ahmed Moosa · [Maryam Mahaboob](https://github.com/maryam843) · Rabiya Ishaq · Rawana Poovathingal
 
 ---
 
